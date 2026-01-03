@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Gift for Mum</title>
+    <!-- Link to our CSS file for styling -->
+    <link rel="stylesheet" href="css/test.css">
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+    <!-- Google Fonts for that luxury feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Lato:wght@300;400&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+</head>
+ 
+<body>
+
+    <!-- SECTION 1: The Lock Screen -->
+    <div id="lock-screen">
+        <div class="lock-content-box">
+            <div class="icon-mj"></div> <!-- Subtle nod to Michael Jackson -->
+            <h1>The Countdown Begins</h1>
+            <p>A gift of appreciation, unlocking soon...</p>
+
+            <div class="countdown-container">
+                <div class="countdown-el">
+                    <p class="big-text" id="days">00</p>
+                    <span>Days</span>
+                </div>
+                <div class="countdown-el">
+                    <p class="big-text" id="hours">00</p>
+                    <span>Hours</span>
+                </div>
+                <div class="countdown-el">
+                    <p class="big-text" id="minutes">00</p>
+                    <span>Minutes</span>
+                </div>
+                <div class="countdown-el">
+                    <p class="big-text" id="seconds">00</p>
+                    <span>Seconds</span>
+                </div>
+            </div>
+
+            <p class="audio-note">Bringing joy and memories to life</p>
+            <p style="opacity: 0.8;">Best viewed on a desktop or laptop</p>
+        </div>
+    </div>
+
+    <!-- SECTION 2: The Main Website Content (Initially Hidden) -->
+    <div id="website-content">
+        <canvas id="confetti-canvas"></canvas>
+
+        <!-- The Landing Page -->
+        <div id="landing-page">
+            <div class="landing-content">
+                <h1>Happy Birthday, <br> Mrs Abigail Egoyibo Onuorah (Ezinne).</h1>
+                <p>This is a gift of appreciation, a reflection of the beautiful story you've written. Thank you for
+                    everything.</p>
+                <button id="enter-button">Begin the Journey...</button>
+            </div>
+        </div>
+
+        <!-- The Photo Album (We will build this later) -->
+        <div id="photo-album-container">
+            <div id="video-overlay"></div>
+            <video autoplay muted loop playsinline id="background-video">
+                <source src="./images/video (2).mp4" type="video/mp4">
+            </video>
+            <div id="album">
+                <!-- Page 1: The Cover -->
+                <div class="page hard">
+                    <h2>A Story of Grace</h2>
+                </div>
+
+                <!-- Page 2: Blank Inside Cover -->
+                <div class="page hard">
+                    <!-- <button class="b1" type="button" onclick="$('#album').turn('page', currentPage - 2);">previous</button>
+                    <button class="b2" type="button" onclick="$('#album').turn('page', currentPage + 2);">next</button> -->
+                </div>
+
+                <!-- Page 3: Your first photo and story -->
+                <div class="page intro-page">
+                    <div class="page-content intro-text">
+                        <h2>To the Queen of Our Hearts. (EZINNE)</h2>
+                        <p style="font-size: larger;">This story begins with love, sacrifice, and grace. This magazine 
+                            celebrates an exceptional mother and grandmother whose eighty years 
+                            have been marked by grace, strength, and deep love for family. 
+                            Within these pages are memories, stories, and tributes that reflect her 
+                            journey, the values she has passed on, and the lasting legacy she continues 
+                            to build. It is a simple but heartfelt celebration of a life wonderfully lived 
+                            and a woman truly cherished.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Page 4: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama11.jpg" class="wideimage" alt="Another memory">
+                        <p>Mrs. Abigail Egoyibo Onuorah (Ezinne) <br> Celebrating a true legend.</p>
+                        
+                    </div>
+                </div>
+
+                <!-- Page 5: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama10.jpg" class="wideimage" alt="Another memory">
+                        <p>A pillar, beacon of hope, and a true caring and beautiful woman.</p>
+                    </div>
+                </div>
+
+                <!-- Page 6: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama4.jpg" alt="Another memory">
+                        <p>Celebrating 80 years of grace and strength.</p>
+                    </div>
+                </div>
+
+                <!-- Page 7: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama6.jpg"  style="width: 280px;" alt="Another memory">
+                        <p>Ezigbo Nne na Nne-nukwu. <br>Mother and grandmother in every sense.</p>
+                        
+                    </div>
+                </div>
+
+                <!-- Page 8: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama2.jpg" style="width: 300px; height:500px" alt="Another memory">
+                        <p>Beauty shaped by time, faith, and love.</p>
+                        <!-- <p>i still cant believe it has been three years since.</p>
+                        <p>You made this day beautiful</p> -->
+                    </div>
+                </div>
+
+                <!-- Page 9: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama3.jpg" alt="Another memory">
+                        <p>Eighty years and still walking in grace.</p>
+                    </div>
+                </div>
+
+                <!-- Page 10: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama9.jpg" class="wideimage1" alt="Another memory">
+                        <p>Draped in culture, crowned with wisdom.</p>
+                    </div>
+                </div>
+
+                <!-- Page 11: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama7.jpg" class="wideimage" alt="Another memory">
+                        <p>A milestone worth celebrating.</p>
+                    </div>
+                </div>
+
+                <!-- Page 12: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama12.jpg" class="wideimage2" alt="Another memory">
+                        <p>EZINNE - A True Mother</p>
+                    </div>
+                </div>
+
+                <!-- Page 13: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama13.jpg" alt="Another memory">
+                        <p>Her care became our strength.</p>
+                    </div>
+                </div>
+
+                <!-- Page 14: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama1.jpg" class="wideimage3" alt="Another memory">
+                        <p>Eighty years of countless sacrifices.</p>
+                        <p></p>
+                    </div>
+                </div>
+
+                <!-- Page 15: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama25.jpg" class="wideimage2" alt="Another memory">
+                        <p>Seventy-three years celebration was just another chapter.</p>
+                    </div>
+                </div>
+
+                <!-- Page 16: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama22.jpg" alt="Another memory">
+                        <p>Surronded by the love of her children</p>
+                    </div>
+                </div>
+
+                <!-- Page 17: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama18.jpg" alt="Another memory">
+                        <p>And her grandchildren.</p>
+                    </div>
+                </div>
+
+                <!-- Page 18: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama20.jpg" alt="Another memory">
+                        <p>Women shaped by one heart.</p>
+                    </div>
+                </div>
+
+                <!-- Page 19: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama23.jpg" class="wideimage2" alt="Another memory">
+                        <p>Both roots and branches, her love reflected.</p>
+                    </div>
+                </div>
+
+                <!-- Page 20: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama34.jpg" class="wideimage2" alt="Another memory">
+                        <p>Always a blessing.</p>
+                    </div>
+                </div>
+
+                <!-- Page 21: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama21.jpg" class="wideimage2" alt="Another memory">
+                        <p>Her legacy lives on in us.</p>
+                    </div>
+                </div>
+
+                <!-- Page 22: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama30.jpg" class="wideimage2" alt="A memory">
+                        <div>
+                            <p>The years kept coming, her strength remained.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 23: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama27.jpg" class="wideimage3" alt="Another memory">
+                        <div>
+                            <p>The journey was far from over.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 24: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama16.jpg" class="wideimage2" alt="Another memory">
+                        <p>The heart of our family.</p>
+                    </div>
+                </div>                
+
+                <!-- Page 25: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama39.jpg" class="wideimage2" alt="Another memory">
+                        <p>Through every milestone, she stood strong</p>
+                    </div>
+                </div>
+
+                <!-- Page 26: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama29.jpg" class="wideimage2" alt="Another memory">
+                        <p>We love you so much.</p>
+                    </div>
+                </div>
+
+                <!-- Page 27: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <h2>Meet The Family</h2>
+                    </div>
+                </div>
+
+                <!-- Page 28: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama67.jpg" class="wideimage2" alt="Another memory">
+                        <p>Mama and Papa</p>
+                    </div>
+                </div>
+
+                <!-- Page 29: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama58.jpg" class="wideimage2" alt="Another memory">
+                        <p>May his soul rests in perfect peace.</p>
+                    </div>
+                </div>
+
+                <!-- Page 30: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama64.jpg" class="wideimage3" alt="Another memory">
+                        <p>Meet Uncle Jerry </p>
+                    </div>
+                </div>
+
+                <!-- Page 31: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama65.jpg" alt="Another memory">
+                        <p>Mama First Born and First Son</p>
+                    </div>
+                </div>
+
+                <!-- Page 32: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama47.jpg" class="wideimage2" alt="Another memory">
+                        <p>Meet Second born - Uncle CY and Family.</p>
+                    </div>
+                </div>
+
+                <!-- Page 33: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama43.jpg" alt="Another memory">
+                        <p>Joy looks really small 😉.</p>
+                    </div>
+                </div>
+
+                <!-- Page 34: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama55.jpg" class="wideimage2"  alt="Another memory">
+                        <p>Meet Mama First Daughter - Aunt Clara</p>
+                    </div>
+                </div>
+
+                <!-- Page 35: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama49.jpg" class="wideimage2" alt="Another memory">
+                        <p>And Family.</p>
+                    </div>
+                </div>
+
+                <!-- Page 36: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama50.jpg" class="wideimage2" alt="Another memory">
+                        <p>Meet Mama Fourth Child - Aunt Ngozi</p>
+                    </div>
+                </div>
+
+                <!-- Page 37: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama45.jpg" class="wideimage2" alt="Another memory">
+                        <p>And her Family</p>
+                    </div>
+                </div>
+
+                <!-- Page 38: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama66.jpg" class="wideimage2" alt="Another memory">
+                        <p>Mama Fifth and Seventh Child - Uncle Chigbo and Uncle Tochukwu</p>
+                    </div>
+                </div>
+
+                <!-- Page 39: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama40.jpg" class="wideimage2" alt="Another memory">
+                        <p>Mama Sixth Child - Aunt Amala</p>
+                    </div>
+                </div>
+
+                <!-- Page 40: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama51.jpg" alt="CHILDREN">
+                        <p>Mama Last Born </p>
+                    </div>
+                </div>
+
+                <!-- Page 41: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama56.jpg" class="wideimage2" alt="Another memory">
+                        <p>Aunt Ogochukwu</p>
+                    </div>
+                </div>
+
+                <!-- Page 42: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama54.jpg" class="wideimage1" alt="Another memory">
+                        <p>Nne anyi, ngọzi nke ezi na ụlọ. (Our mother, the blessing of the family).</p>
+                    </div>
+                </div>
+
+                <!-- Page 43: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama52.jpg" class="wideimage3" alt="Another memory">
+                        <p>Then and now, unmistakably her.</p>
+                    </div>
+                </div>
+
+                <!-- Page 44: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama60.jpg" alt="Another memory">
+                        <p>Ogologo ndu na ezi ahuike. (Long life and good health).</p>
+                    </div>
+                </div>
+
+                <!-- Page 45: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama61.jpg" alt="Another memory">
+                        <p>Chukwu gozie gi, Nne. (God bless you, Mother.)</p>
+                    </div>
+                </div>
+
+                <!-- Page 46: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama62.jpg" alt="Another memory">
+                        <p>Thank you so much for being a blessing.</p>
+                    </div>
+                </div>
+
+                <!-- Page 47: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama63.jpg" alt="Another memory">
+                        <p>We love you so much.</p>
+                    </div>
+                </div>
+
+                <!-- Page 48: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama70.jpg" class="wideimage2" alt="Another memory">
+                        <p>The Granddaughters.</p>
+                    </div>
+                </div>
+
+                <!-- Page 49: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <video class="page-video" autoplay muted loop playsinline>
+                            <source src="./images/video3.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p>A special moment we will always remember ❤️</p>
+                    </div>
+                </div>
+
+                <!-- Page 50: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama71.jpg" class="wideimage2" alt="Another memory">
+                        <p>Mama and Family</p>
+                    </div>
+                </div>
+
+                <!-- Page 51: Your second photo and story -->
+                <div class="page">
+                    <div class="page-content">
+                        <img src="./images/mama69.jpg" alt="Another memory">
+                        <p>Happy Birthday, Mama!!❤️🎉</p>
+                    </div>
+                </div>
+
+                <!-- Page 52: Your second photo and story -->
+                <div class="page end-page">
+                    <div class="page-content end-reveal">
+                        <h3>Courtesy of the Family</h3>
+                        <p>We love you mum</p>
+                        <p>Enjoy your day 💕</p>
+                    </div>
+                </div>
+
+
+                <!-- Page 53: Blank Inside Back Cover -->
+                <div class="page hard"></div>
+
+                <!-- Page 54: The Back Cover -->
+                <div class="page hard"></div>
+            </div>
+            <button class="b1" id="prev-btn" style="display: none;">&lt;</button>
+            <button class="b1" id="next-btn" style="display: block;">&gt;</button>
+        </div>
+
+        <!-- The background audio file -->
+        <audio id="background-song" loop>
+            <source src="audio\God_is_in_this_story.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!--   -->
+
+    <!-- Link to our JavaScript file for functionality -->
+    <script type="text/javascript" src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="./js/turn.min.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
